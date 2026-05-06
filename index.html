@@ -2,65 +2,105 @@
 <html>
 <head>
   <title>Sadia Hussain</title>
+
   <style>
     body {
       font-family: Arial, sans-serif;
-      margin: 40px;
+      margin: 0;
       line-height: 1.6;
-      max-width: 800px;
     }
-    h1 { color: #2c3e50; }
-    h2 { margin-top: 30px; color: #34495e; }
+
+    /* NAVBAR */
+    nav {
+      position: sticky;
+      top: 0;
+      background: #ffffff;
+      padding: 15px;
+      border-bottom: 1px solid #ddd;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #2c3e50;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #2980b9;
+    }
+
+    /* CONTENT */
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    h2 {
+      margin-top: 50px;
+      color: #34495e;
+    }
+
     img {
+      display: block;
+      margin: 20px auto;
       width: 150px;
       border-radius: 50%;
     }
-    .links a {
-      margin-right: 15px;
-      text-decoration: none;
-      color: #2980b9;
+
+    html {
+      scroll-behavior: smooth;
     }
   </style>
 </head>
 
 <body>
 
-  <!-- NAME + PHOTO -->
-  <h1>Sadia Hussain</h1>
-  <img src="photo.jpg" alt="My Photo">
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-  <!-- ABOUT -->
-  <h2>About Me</h2>
-  <p>
-    I work in computer vision, focusing on category discovery and representation learning in hyperbolic spaces.
-  </p>
+  <div class="container">
 
-  <!-- RESEARCH -->
-  <h2>Research</h2>
-  <ul>
-    <li>Generalized Category Discovery</li>
-    <li>Hyperbolic Representation Learning</li>
-    <li>Remote Sensing Applications</li>
-  </ul>
+    <h1>Sadia Hussain</h1>
+    <img src="photo.jpg" alt="My Photo">
 
-  <!-- PUBLICATIONS -->
-  <h2>Publications</h2>
-  <ul>
-    <li>Paper Title 1 (Conference, Year)</li>
-    <li>Paper Title 2 (Journal, Year)</li>
-  </ul>
+    <!-- ABOUT -->
+    <h2 id="about">About</h2>
+    <p>
+      I work in computer vision, focusing on category discovery and representation learning in hyperbolic spaces.
+    </p>
 
-  <!-- LINKS -->
-  <h2>Links</h2>
-  <div class="links">
-    <a href="https://github.com/sadiahussain">GitHub</a>
-    <a href="https://linkedin.com">LinkedIn</a>
-    <a href="https://scholar.google.com">Google Scholar</a>
+    <!-- RESEARCH -->
+    <h2 id="research">Research</h2>
+    <ul>
+      <li>Generalized Category Discovery</li>
+      <li>Hyperbolic Representation Learning</li>
+      <li>Remote Sensing Applications</li>
+    </ul>
+
+    <!-- PUBLICATIONS -->
+    <h2 id="publications">Publications</h2>
+    <ul>
+      <li>Paper Title 1 (Conference, Year)</li>
+      <li>Paper Title 2 (Journal, Year)</li>
+    </ul>
+
+    <!-- CONTACT -->
+    <h2 id="contact">Contact</h2>
+    <p>Email: your-email@example.com</p>
+
   </div>
-
-  <!-- CONTACT -->
-  <h2>Contact</h2>
-  <p>Email: your-email@example.com</p>
 
 </body>
 </html>
